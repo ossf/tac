@@ -57,7 +57,7 @@ Our public tools continue to see adoption:
 
 * **Threat-Model**: The ASF uses [threat-model](https://github.com/alpha-omega-security/threat-model) to anchor its scans, [Apache Magpie](https://magpie.apache.org/docs/security/security-model-preparation/) integrates it into its security model skills, and the Rust Foundation wrote about its utility in [Reducing slop LLM reports by documenting your project's intended use case](https://alpha-omega.dev/blog/reducing-slop-llm-reports-by-documenting-your-projects-intended-use-case/).  
 * **Harness**: The PHP team built TAMIS on our harness and contributed features back.  
-* **Guides**: We host The Maintainer's Guide to GitHub Security Advisories in our GitHub organization, alongside our earlier guide for AI-assisted finders.
+* **Guides**: We host [The Maintainer's Guide to GitHub Security Advisories](https://alpha-omega-security.github.io/maintainers-security-advisory-guide/) in our GitHub organization, alongside our earlier guide for AI-assisted finders.
 * **PQ Atlas**: We've added [PQ Atlas](https://alpha-omega-security.github.io/awesome-post-quantum-support/), a searchable, community-maintained catalog of post-quantum cryptography support in open source. It links projects, versions, algorithms, and protocol integrations to supporting sources, helping maintainers and adopters understand where support exists and what its limits are. The catalog distinguishes algorithm APIs from protocol integrations and released support from prototypes. It is currently a pre-release undergoing validation, not a deployment recommendation or assurance of security.
 
 ### **Policy and community**
@@ -99,7 +99,7 @@ We continue to publish blogs multiple times a week (usually written by our grant
 * [LangChain Audit Complete\!](https://alpha-omega.dev/blog/langchain-audit-complete/)  
 * [io\_uring Audit Complete\!](https://alpha-omega.dev/blog/io_uring-audit-complete/)  
 * [Mbed-TLS Audit Complete\!](https://alpha-omega.dev/blog/mbed-tls-audit-complete/)  
-* [vLLM audit complete\!](https://alpha-omega.dev/blog/vllm-audit-complete/)
+* [vLLM Audit complete\!](https://alpha-omega.dev/blog/vllm-audit-complete/)
 
 #### **Press, podcasts, and talks**
 
@@ -108,20 +108,20 @@ We continue to publish blogs multiple times a week (usually written by our grant
 * [The ASF Responsible AI Initiative (with Jeff Genender & Andrew Musselman)](https://www.youtube.com/watch?v=DgQtZzeHX2w) (video)  
 * [Python Security: What we've done, now AI & Glasswing are changing everything](https://www.youtube.com/watch?v=RP5djmTSbCk) (PyCon US talk, sponsored by Alpha-Omega)
 
-Andrew Nesbitt continues to [blog regularly](https://nesbitt.io/posts/) on topics we care deeply about, including [Weekend at Bernie's II](https://alpha-omega.dev/blog/weekend-at-bernies-ii/), [Signing and Attestations Across Package Registries](https://nesbitt.io/2026/10/30/signing-and-attestations-across-package-registries.html), [Unfinished Work in Package Security](https://nesbitt.io/2026/09/22/unfinished-work-in-package-security.html), and [Package Manager Trends](https://nesbitt.io/2026/09/10/package-manager-trends.html).
+Andrew Nesbitt continues to [blog regularly](https://nesbitt.io/posts/) on topics we care deeply about, including [Weekend at Bernie's II](https://alpha-omega.dev/blog/weekend-at-bernies-ii/), [Signing and Attestations Across Package Registries](https://nesbitt.io/2026/10/30/signing-and-attestations-across-package-registries.html), [Unfinished Work in Package Security](https://nesbitt.io/2026/09/22/unfinished-work-in-package-security.html), [Package Manager Trends](https://nesbitt.io/2026/09/10/package-manager-trends.html), and the [Contributor Pledge](https://contributorpledge.com/).
 
 ### **Up Next**
 
-* **SEiR**: We'll be seeking additional funders over the next two months. CPAN's April Task Force will publish its final report as its term closes.  
-* **Grants**: Our next grant season starts in January 2027, with four categories: audits, staffing, package registry security, and experiments. Kevin King wrote up [what makes a good proposal](https://alpha-omega.dev/blog/what-makes-a-good-alpha-omega-grant-proposal/). We expect package registry proposals to show progress against the OpenSSF guidelines at repos.openssf.org. If you're interested in applying, find us in \#alpha-omega on the OpenSSF Slack or at our monthly public meeting.  
+* **SEiR**: We'll be seeking additional funders over the next two months.  
+* **Grants**: Our next grant season starts in January 2027. Kevin King wrote up [what makes a good proposal](https://alpha-omega.dev/blog/what-makes-a-good-alpha-omega-grant-proposal/). If you're interested in applying, find us in \#alpha-omega on the OpenSSF Slack or at our monthly public meeting. The recent post-quantum news is also guiding our thinking about where we should focus our attention over the next few months.
 * **Annual Report**: We're working on our 2026 Annual Report, which we expect to publish in January.  
 * **Roundtable follow-ups**: The criticality working group and the abandoned package discussions from Prague will continue.  
 * **Meetings and events**: We continue to hold regular meetings with our key stakeholders, including SEiRs. We continue to speak (and support our grant recipients speaking) at major conferences around the world.
 
 ### **Funding Updates**
 
-* Google renewed its membership with a \$2.5 million contribution.  
-* We welcomed Citi as the first dedicated funder for the SEiR program.  
+* Google renewed its membership with a \$2.75 million contribution.  
+* We welcomed Citi as the first dedicated funder for the SEiR program.
 * Recent grants include Packagist (Artifact Integrity for Packagist.org and Composer), Rust (TUF-based signing, mirroring, and verification in Cargo and rustup), the Rust Foundation (Discovery and prototyping for an ecosystem curation program) and the SCORED paper track. The full list is on our [grant recipients](https://alpha-omega.dev/grants/grantrecipients/) page.
 
 ### **Questions/Issues for the TAC**
