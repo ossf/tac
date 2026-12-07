@@ -58,6 +58,7 @@ Our public tools continue to see adoption:
 * **Threat-Model**: The ASF uses [threat-model](https://github.com/alpha-omega-security/threat-model) to anchor its scans, [Apache Magpie](https://magpie.apache.org/docs/security/security-model-preparation/) integrates it into its security model skills, and the Rust Foundation wrote about its utility in [Reducing slop LLM reports by documenting your project's intended use case](https://alpha-omega.dev/blog/reducing-slop-llm-reports-by-documenting-your-projects-intended-use-case/).  
 * **Harness**: The PHP team built TAMIS on our harness and contributed features back.  
 * **Guides**: We host The Maintainer's Guide to GitHub Security Advisories in our GitHub organization, alongside our earlier guide for AI-assisted finders.
+* **PQ Atlas**: We've added [PQ Atlas](https://alpha-omega-security.github.io/awesome-post-quantum-support/), a searchable, community-maintained catalog of post-quantum cryptography support in open source. It links projects, versions, algorithms, and protocol integrations to supporting sources, helping maintainers and adopters understand where support exists and what its limits are. The catalog distinguishes algorithm APIs from protocol integrations and released support from prototypes. It is currently a pre-release undergoing validation, not a deployment recommendation or assurance of security.
 
 ### **Policy and community**
 
