@@ -121,7 +121,7 @@ Andrew Nesbitt continues to [blog regularly](https://nesbitt.io/posts/) on topic
 
 * Google renewed its membership with a \$2.5 million contribution.  
 * We welcomed Citi as the first dedicated funder for the SEiR program.  
-* Recent grants include Packagist (Artifact Integrity for Packagist.org and Composer), Rust (TUF-based signing, mirroring, and verification in Cargo and rustup), the Rust Foundation (Discovery and prototyping for an ecosystem curation program) and the SCORED papertrack. The full list is on our [grant recipients](https://alpha-omega.dev/grants/grantrecipients/) page.
+* Recent grants include Packagist (Artifact Integrity for Packagist.org and Composer), Rust (TUF-based signing, mirroring, and verification in Cargo and rustup), the Rust Foundation (Discovery and prototyping for an ecosystem curation program) and the SCORED paper track. The full list is on our [grant recipients](https://alpha-omega.dev/grants/grantrecipients/) page.
 
 ### **Questions/Issues for the TAC**
 
