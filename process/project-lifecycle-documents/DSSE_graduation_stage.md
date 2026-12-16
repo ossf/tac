@@ -79,7 +79,7 @@ There are [more than 8K projects](https://github.com/secure-systems-lab/go-secur
 
 [The Python implementation](https://github.com/secure-systems-lab/securesystemslib/) also has [more than a thousand dependents](https://github.com/secure-systems-lab/securesystemslib/network/dependents).  
 
-DSSE was also [adopted by] the most starred project on GitHub, (https://github.com/openclaw/openclaw/pull/98299) [OpenClaw](https://github.com/openclaw/openclaw).  OpenClaw reimplemented DSSE in TypeScript.  
+DSSE was also [implemented in TypeScript and adopted](https://github.com/openclaw/openclaw/pull/98299) by the most starred project on GitHub, (https://github.com/openclaw/openclaw/pull/98299) [OpenClaw](https://github.com/openclaw/openclaw).   
 
 Sigstore, SLSA, gittuf, in-toto, TUF, and many other OpenSSF / CNCF projects use DSSE.
 
