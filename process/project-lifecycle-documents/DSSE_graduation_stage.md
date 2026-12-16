@@ -84,47 +84,53 @@ DSSE was also [adopted by] the most starred project on GitHub, (https://github.c
 Sigstore, SLSA, gittuf, in-toto, TUF, and many other OpenSSF / CNCF projects use DSSE.
 
 ### Release cadence
-The different implementations of DSSE do have regular releases of the library.  However, DSSE was designed to be simple and not need to change.  So the specification itself is stable.  DSSE recently joined the [Software Supply Chain Security Series](https://github.com/software-supply-chain-security-series) and is proceeding with ISO standardization.
+The different implementations of DSSE do have regular releases.  However, DSSE was designed to be simple and not need to change.  The 1.0.0 release was 5 years ago and it has had two patch updates since.  So the specification itself is stable.  DSSE recently joined the [Software Supply Chain Security Series](https://github.com/software-supply-chain-security-series) and is proceeding with ISO standardization.
+
+The latest specification version is [1.0.2](https://github.com/dsse-lf/dsse/tree/v1.0.2). 
 
 ### Governance
-Projects must have documented project governance and be able to demonstrate that governance in action.
-  * "link to governance documents"
+[Project governance is documented](https://github.com/dsse-lf/dsse/blob/master/governance/01-community-specification-license-v1.md) following the Community Specification License 1.0 model from the Joint Development Foundation (JDF).
 
-Have a defined and documented roadmap and annual goals for the project
-  * "link to roadmap and goals"
+- [Governance Repository](https://github.com/dsse-lf/dsse/tree/master/governance)
+- [MAINTAINERS.md](https://github.com/dsse-lf/dsse/blob/master/MAINTAINERS.md)
 
-Project has met at least 4 times over a period of at least 2 months since becoming incubating
-  * "link to meeting agenda"
+The Steering Committee can be reached at:
+- GitHub: @dsse-lf/dsse
+- Slack: https://cloud-native.slack.com (#dsse)
 
-Implements, practices, and refines mature software development and release practices, such as adherence to semantic versioning, and having a declared policy for stable releases and backported fixes.
-  * "link to policy for (or describe here) software development and release practices"
+**Roadmap and Goals:**
 
-Projects should harden their build systems in accordance with the SLSA Framework
-  * "link to policy for (or describe here) hardened build system"
+The project roadmap is here: https://github.com/dsse-lf/dsse#roadmap
+
+Our major 2027 goal is ISO standardization of v1.0.2.
+
+**Meeting Cadence:**
+
+The project holds meetings with the monthly TUF and in-toto community meetings.  Given the very infrequent need for DSSE related discussions, those meetings serve as touch points for DSSE, when needed.
+
+**Software Development Practices:**
+
+As a specification project, DSSE follows mature development practices:
+- Semantic versioning for specification releases
+- Community Specification Development Process for changes
+- Clear version management policies documented in governance
+
+**SLSA Build System Hardening:**
+
+N/A - DSSE is a specification and does not need build hardening.
 
 ### Security audit
-When applicable, projects must have completed a security audit through a third party and addressed audit findings and recommendations.
-  * "link to results of security audit"
 
-### Security Baseline
-
-The project meets all applicable Security Baseline requirements:
- * [ ] [Security Baseline - Once Sandbox](https://github.com/ossf/tac/blob/main/process/security_baseline.md#security-baseline---once-sandbox)
- * [ ] [Security Baseline - To Become Incubating](https://github.com/ossf/tac/blob/main/process/security_baseline.md#security-baseline---to-become-incubating)
- * [ ] [Security Baseline - Once incubating](https://github.com/ossf/tac/blob/main/process/security_baseline.md#security-baseline---once-incubating)
- * [ ] [Security Baseline - To Become Graduated](https://github.com/ossf/tac/blob/main/process/security_baseline.md#security-baseline---to-become-graduated)
+N/A - DSSE is a specification project. Traditional security audits apply to software implementations, not specifications. The specification itself undergoes extensive community review and consensus processes through the Community Specification model.  However, our implementations have been subject to frequent security audits, especially as parts of the audits for dependent components, especially TUF and in-toto.
 
 ### Project References
-The project must provide a list of existing resources with links to the repository, website, a roadmap, contributing guide, demos and walkthroughs, and any other material to showcase the existing breadth, maturity, and direction of the project.
 
  Reference              | URL |
 |-----------------------|-----|
 | Repo                  | https://github.com/dsse-lf/dsse#dsse-dead-simple-signing-envelope    |
 | Website               |  https://github.com/dsse-lf/dsse#dsse-dead-simple-signing-envelope   |
-| Contributing guide (Go implementation)    | https://github.com/secure-systems-lab/go-securesystemslib#contributing    |
-| Security.md           |     |
-| Roadmap               |     |
-| Demos                 |     |
-| Best Practices Badge  |     |
-| Scorecard integration |     |
-| Other                 |     |
+| Security.md | N/A (specification project) |
+| Roadmap               |  https://github.com/dsse-lf/dsse#roadmap   |
+| Governance | https://github.com/dsse-lf/dsse/tree/master/governance |
+| Specification | https://github.com/dsse-lf/dsse/tree/v1.0.2 |
+| Slack | https://cloud-native.slack.com (#dsse)  We plan to move to the OpenSSF slack after admission |
