@@ -20,7 +20,7 @@ DSSE has maintainers across many different companies (Google, NYU, Purdue, Apple
 | Trishank Karthik Kuppusamy | @trishankatdatadog | Apple |
 | Aditya Sirish A Yelgundhalli | @adityasaky | Bloomberg |
 | Marina Moore | @mnm678 | Edera |
-| Joshua Lock | @joshuagl | Verizon |
+| Joshua Lock | @joshuagl | King's College London |
 | Lukas Pühringer | @lukpueh | Eclipse Foundation |
 
 ### Mission of the project
