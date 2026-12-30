@@ -4,6 +4,7 @@
 - [Abhishek Arya](https://github.com/inferno-chromium)
 - [Aeva Black](https://github.com/AevaOnline)
 - [Josh Bressers](https://github.com/joshbressers)
+- [Bob Callaway](https://github.com/bobcallaway)
 - [Phil Estes](https://github.com/estesp)
 - [Sarah Evans](https://github.com/sevansdell)
 - Jennifer Fernick
@@ -15,4 +16,7 @@
 - Rao Lakkakula
 - [Dan Lorenc](https://github.com/dlorenc)
 - [Marcela Melara](https://github.com/marcelamelara)
+- [Carlos Tadeu Panato Junior](https://github.com/cpanato)
+- [Tracy Ragan](https://github.com/TracyRagan)
 - [Christopher "CRob" Robinson](https://github.com/SecurityCRob)
+- [Zach Steindler](https://github.com/steiza)
