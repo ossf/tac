@@ -23,19 +23,19 @@ Meetings are also recorded and posted to the [OpenSSF YouTube channel](https://w
 
 ## TAC Members
 
-| Name             | Position | Email                          | Organization | Term                      |
-| ---------------- | :--------: | ------------------------------ | ------------ | --------------------------|
-| Arnaud J Le&nbsp;Hors | | lehors@us.ibm.com              | IBM          | January 2026 - December 2027 |
-| Bob Callaway     | Vice Chair | bcallaway@google.com           | Google       | January 2026 - December 2026 |
-| Michael Lieberman|  | mike@kusari.dev                | Kusari       | January 2025 - December 2026 |
-| Zach Steindler   | Chair | steiza@github.com         | GitHub       | January 2026 - December 2026 |
-| Michael Scovetta | | michael.scovetta@microsoft.com | Microsoft | January 2026 - December 2027|
-| Carlos Tadeu Panato Junior | | ctadeu@gmail.com | Chainguard | September 2026 - December 2026 |
-| Stephen Augustus | | openssf@auggie.dev | Bloomberg L.P. | January 2026 - December 2026\* |
-| Georg Kunz | | georg.kunz@ericsson.com | Ericsson | January 2026 - December 2026\* |
-| Tracy Ragan| | tracy@deployhub.com | DeployHub | January 2026 - December 2026\* |
+| Name | GitHub | Position | Email | Organization | Term |
+| --- | --- | :---: | --- | --- | --- |
+| Dan Appelquist | [@torgo](https://github.com/torgo) |  | dan@torgo.com | Samsung | January 2027 - December 2027&dagger; |
+| Stephen Augustus | [@justaugustus](https://github.com/justaugustus) | Chair | openssf@auggie.dev | Bloomberg | January 2027 - December 2028 |
+| Hayden Blauzvern | [@Hayden-IO](https://github.com/Hayden-IO) |  | openssf@hayden.io | Independent | January 2027 - December 2028 |
+| Hannah Elizabeth Braswell | [@hbraswelrh](https://github.com/hbraswelrh) |  | TBD | Red Hat | January 2027 - December 2027\*&dagger; |
+| Georg Kunz | [@gkunz](https://github.com/gkunz) |  | georg.kunz@ericsson.com | Ericsson | January 2027 - December 2028 |
+| Arnaud J Le&nbsp;Hors | [@lehors](https://github.com/lehors) | Vice Chair | lehors@us.ibm.com | IBM | January 2026 - December 2027 |
+| Michael Lieberman | [@mlieberman85](https://github.com/mlieberman85) |  | mike@kusari.dev | Kusari | January 2027 - December 2027\*&dagger; |
+| Michael Scovetta | [@scovetta](https://github.com/scovetta) |  | michael.scovetta@microsoft.com | Microsoft | January 2026 - December 2027 |
+| Yesenia Yser | [@Cyber-JiuJiteria](https://github.com/Cyber-JiuJiteria) |  | TBD | Microsoft | January 2027 - December 2027\*&dagger; |
 
-*NOTE: `*`-marked entries denote TAC members appointed by the OpenSSF Governing Board; all other members are community-elected.*
+<sub>Legend: \* Governing Board appointee; &dagger; one-year term.</sub>
 
 ## Charter
 
