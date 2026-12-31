@@ -27,7 +27,7 @@ Meetings are also recorded and posted to the [OpenSSF YouTube channel](https://w
 | --- | --- | :---: | --- | --- | --- |
 | Dan Appelquist | [@torgo](https://github.com/torgo) |  | dan@torgo.com | Samsung | January 2027 - December 2027&dagger; |
 | Stephen Augustus | [@justaugustus](https://github.com/justaugustus) | Chair | openssf@auggie.dev | Bloomberg | January 2027 - December 2028 |
-| Hayden Blauzvern | [@Hayden-IO](https://github.com/Hayden-IO) |  | TBD | Independent | January 2027 - December 2028 |
+| Hayden Blauzvern | [@Hayden-IO](https://github.com/Hayden-IO) |  | openssf@hayden.io | Independent | January 2027 - December 2028 |
 | Hannah Elizabeth Braswell | [@hbraswelrh](https://github.com/hbraswelrh) |  | TBD | Red Hat | January 2027 - December 2027\*&dagger; |
 | Georg Kunz | [@gkunz](https://github.com/gkunz) |  | georg.kunz@ericsson.com | Ericsson | January 2027 - December 2028 |
 | Arnaud J Le&nbsp;Hors | [@lehors](https://github.com/lehors) | Vice Chair | lehors@us.ibm.com | IBM | January 2026 - December 2027 |
